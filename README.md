@@ -204,3 +204,10 @@ BASE_URL=http://localhost:3001 node tests/api-test.mjs
 ```
 
 The script verifies unauthenticated access, tampered cookies, Zod validation, malformed JSON, role-based access control, all valid transitions, terminal state protection, and missing request handling.
+
+
+## Submission
+
+- GitHub Repository: Request Manager - https://github.com/KelvinChovatiya/requests-management.git
+- Live Deployment: https://requests-management-nu.vercel.app/
+- Demo Video: [Watch Demo] - https://www.loom.com/share/4879e92abe8f47a1a2a537fea6f7bcad
